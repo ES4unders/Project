@@ -1,0 +1,8 @@
+{
+  "inline-style-disabled": 0,
+  "id-unique": true,
+  "tagname-lowercase": true,
+  "tag-pair": true,
+  "spec-char-escape": true,
+  "attr-unsafe-chars": true
+}

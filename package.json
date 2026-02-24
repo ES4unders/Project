@@ -1,0 +1,41 @@
+{
+  "name": "dispute-management",
+  "version": "1.0.0",
+  "description": "Dispute management system server",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.450.0",
+    "@aws-sdk/s3-request-presigner": "^3.450.0",
+    "@fastify/cors": "^11.2.0",
+    "@fastify/jwt": "^5.0.1",
+    "@fastify/rate-limit": "^10.3.0",
+    "@fastify/static": "^9.0.0",
+    "argon2": "^0.30.0",
+    "bcrypt": "^5.1.1",
+    "dayjs": "^1.11.9",
+    "dotenv": "^16.1.4",
+    "fastify": "^5.7.4",
+    "nodemailer": "^6.9.5",
+    "pdf-lib": "^1.17.1",
+    "pg": "^8.11.0",
+    "pg-boss": "^8.4.1",
+    "stripe": "^14.22.0",
+    "uuid": "^9.0.0"
+  },
+  "devDependencies": {
+    "@types/argon2": "^0.14.1",
+    "@types/node": "^20.10.1",
+    "@types/nodemailer": "^6.4.14",
+    "@types/pg": "^8.16.0",
+    "@types/uuid": "^9.0.2",
+    "ts-node-dev": "^2.0.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.3.3"
+  }
+}

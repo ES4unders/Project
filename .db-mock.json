@@ -1,0 +1,48 @@
+{
+  "users": [
+    {
+      "id": "users_1771969146483_0.7711808016986933",
+      "email": "test@example.com",
+      "password_hash": "$argon2id$v=19$m=65536,t=3,p=4$WWqpMd1LzFh7JkwiBC5rYg$mlH4DXYcLqNLVa7ZW07nw3uPCfbCNq+g4+c7NRcEYNo",
+      "full_name": null
+    }
+  ],
+  "organisations": [
+    {
+      "id": "organisations_1771969146484_0.9165288729311827",
+      "name": "Test Org"
+    }
+  ],
+  "workspaces": [
+    {
+      "id": "workspaces_1771969146484_0.99426911085496",
+      "org_id": "organisations_1771969146484_0.9165288729311827",
+      "name": "Main Workspace",
+      "slug": "main-workspace"
+    }
+  ],
+  "organisation_memberships": [
+    {
+      "id": "organisation_memberships_1771969146484_0.8828810407680885",
+      "org_id": "organisations_1771969146484_0.9165288729311827",
+      "user_id": "users_1771969146483_0.7711808016986933",
+      "role": "owner"
+    }
+  ],
+  "workspace_memberships": [
+    {
+      "id": "workspace_memberships_1771969146485_0.6763630740646911",
+      "org_id": "organisations_1771969146484_0.9165288729311827",
+      "workspace_id": "workspaces_1771969146484_0.99426911085496",
+      "user_id": "users_1771969146483_0.7711808016986933",
+      "role": "owner"
+    }
+  ],
+  "disputes": [],
+  "evidence_items": [],
+  "subscriptions": [],
+  "integrations": [],
+  "templates": [],
+  "packets": [],
+  "packet_versions": []
+}
